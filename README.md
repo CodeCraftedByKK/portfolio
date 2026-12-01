@@ -39,7 +39,7 @@ A responsive, dark-themed personal portfolio built with plain HTML, CSS and Java
 
 ## About the Project
 
-This portfolio presents who I am, what I have built, and what I am learning. I am a B.Tech Computer Science & Engineering student at **GLA University, Mathura**. I enjoy working across the stack, from Java and C++ logic to responsive web interfaces and Arduino sensor simulations. I built the site from scratch to practise clean, maintainable front-end code.
+This portfolio presents who I am, what I have built, and what I am learning. I am a B.Tech Computer Science & Engineering student at **GLA University, Mathura**. I enjoy working across the stack, from Java and C++ logic to responsive web interfaces. I built the site from scratch to practise clean, maintainable front-end code.
 
 ---
 
