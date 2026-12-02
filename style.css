@@ -1242,6 +1242,44 @@ h2 {
   align-items: start;
 }
 
+.latest-posts .mono-tag {
+  font-family: var(--font-mono);
+  color: var(--accent-red);
+  letter-spacing: 0.08em;
+  margin-bottom: 1rem;
+}
+
+.post-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 1rem;
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: border-color 0.3s var(--ease-smooth),
+              box-shadow 0.3s var(--ease-smooth);
+}
+
+.post-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-soft), var(--shadow-glow);
+}
+
+.post-card iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: 10px;
+}
+
+.post-card + .post-card {
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 900px) {
+  .contact-grid { grid-template-columns: 1fr; }
+}
+
 .contact-copy {
   color: var(--ink-muted);
   margin: 1rem 0 2rem;

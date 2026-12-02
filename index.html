@@ -467,42 +467,56 @@
 
 <!-- ================= END EDUCATION SECTION ================= -->
 
+<!-- ================= CONTACT SECTION ================= -->
+<section id="contact" class="section border-top">
+  <div class="container contact-grid">
 
-    <!-- ================= CONTACT SECTION ================= -->
-    <section id="contact" class="section border-top">
-      <div class="container contact-grid">
-        <div>
-          <span class="section-num">05 / CONNECT</span>
-          <h2>Let’s Build Something Together</h2>
-          <p class="contact-sub contact-copy">
-            Have an internship opportunity, hackathon team invite, or project idea? Drop a message or copy my email below.
-          </p>
+    <!-- LEFT column: heading, copy, email box, form -->
+    <div>
+      <span class="section-num">05 / CONNECT</span>
+      <h2>Let’s Build Something Together</h2>
+      <p class="contact-sub contact-copy">
+        Have an internship opportunity, hackathon team invite, or project idea? Drop a message or copy my email below.
+      </p>
 
-          <!-- UPDATE YOUR EMAIL HERE -->
-          <div class="email-box">
-  <span id="emailText" class="mono-tag email-val">communicatewithkk@gmail.com</span>
-  <button type="button" id="copyEmailBtn" class="btn btn-sm">Copy Email</button>
-</div>
-
-        <form id="contactForm" class="contact-form">
-          <div class="form-group">
-            <label for="senderName">Your Name</label>
-            <input type="text" id="senderName" required placeholder="Jane Doe" />
-          </div>
-          <div class="form-group">
-            <label for="senderEmail">Your Email</label>
-            <input type="email" id="senderEmail" required placeholder="jane@example.com" />
-          </div>
-          <div class="form-group">
-            <label for="senderMessage">Message</label>
-            <textarea id="senderMessage" rows="4" required placeholder="Tell me about your project or opportunity..."></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary full-width">Send Message</button>
-          <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
-        </form>
+      <!-- UPDATE YOUR EMAIL HERE -->
+      <div class="email-box">
+        <span id="emailText" class="mono-tag email-val">communicatewithkk@gmail.com</span>
+        <button type="button" id="copyEmailBtn" class="btn btn-sm">Copy Email</button>
       </div>
-    </section>
-  </main>
+
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <label for="senderName">Your Name</label>
+          <input type="text" id="senderName" required placeholder="Jane Doe" />
+        </div>
+        <div class="form-group">
+          <label for="senderEmail">Your Email</label>
+          <input type="email" id="senderEmail" required placeholder="jane@example.com" />
+        </div>
+        <div class="form-group">
+          <label for="senderMessage">Message</label>
+          <textarea id="senderMessage" rows="4" required placeholder="Tell me about your project or opportunity..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Send Message</button>
+        <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <!-- RIGHT column: latest posts -->
+    <aside class="latest-posts">
+      <p class="mono-tag">LATEST POSTS</p>
+
+      <div class="post-card">
+        <iframe
+          src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7531426286498639872"
+          width="100%" height="600" frameborder="0"
+          allowfullscreen loading="lazy" title="LinkedIn post"></iframe>
+      </div>
+    </aside>
+
+  </div>
+</section>
 
   <!-- ================= FOOTER ================= -->
   <footer class="footer border-top">
