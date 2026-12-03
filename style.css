@@ -1382,6 +1382,43 @@ h2 {
   margin-top: 0.2rem;
 }
 
+.email-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Add this line */
+  gap: 1rem;
+  padding: 1.15rem 1.35rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+}
+
+.email-val {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-top: 0.2rem;
+}
+
+/* Add these two blocks below line 383 */
+.contact-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-whatsapp {
+  background-color: #25D366;
+  color: #0b0b0b;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1ebe5d;
+}
+
 .contact-form {
   background-color: var(--bg-card);
   border: 1px solid var(--border-subtle);
