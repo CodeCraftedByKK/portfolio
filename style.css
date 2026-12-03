@@ -1317,6 +1317,17 @@ h2 {
   margin-bottom: 1rem;
 }
 
+.newsletter-embed-wrap {
+  width: 100%;
+  max-width: 480px;
+  margin: 2rem auto;
+}
+
+.newsletter-embed-wrap iframe {
+  display: block;
+  max-width: 100%;
+}
+
 .post-card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-subtle);
