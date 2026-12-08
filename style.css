@@ -601,6 +601,7 @@ h2 {
   gap: 0.5rem;
 }
 
+
 .filter-btn {
   background: var(--bg-surface);
   color: var(--ink-muted);
@@ -815,6 +816,8 @@ h2 {
     padding: 1.25rem;
   }
 }
+
+.project-top .project-category { margin-bottom: 0; }
 
 
 /* ==========================================================================
